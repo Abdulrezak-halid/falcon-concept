@@ -1,0 +1,61 @@
+<html><head><meta charset="utf-8"><title>Falcon-concept Demo Report</title>
+<style>
+    body { font-family: Arial, sans-serif; max-width: 900px; margin: 24px auto; }
+    pre { background: #f6f8fa; padding: 12px; overflow: auto; }
+    .meta { color: #555; }
+    button.copy { margin-left: 8px; }
+    </style>
+<script>
+    function copyText(id) {
+      const t = document.getElementById(id).innerText;
+      navigator.clipboard.writeText(t).then(()=>{
+        alert('Copied to clipboard');
+      }).catch(()=>{ alert('Copy failed'); });
+    }
+    </script>
+</head><body>
+<h1>falcon-concept — Demo Report</h1>
+<div class="meta">Generated: 2025-12-02T21:28:21.770788Z</div>
+
+    <section>
+      <h2>Parameters</h2>
+      <pre>q = 32749
+n = 4</pre>
+    </section>
+    
+
+    <section>
+      <h2>Public Key (t)</h2>
+      <pre id=pub_t>[15495, 19335, 17084, 5073]</pre><button class='copy' onclick="copyText('pub_t')">Copy public t</button>
+    </section>
+    
+
+    <section>
+      <h2>Secret Key (s)</h2>
+      <pre id=secret_s>[-1, 1, 2, 1]</pre><button class='copy' onclick="copyText('secret_s')">Copy secret s</button>
+    </section>
+    
+
+    <section>
+      <h2>Signature</h2>
+      <pre id=sig_z>z = [27159, 5588, 11175, 5586]
+c = 5588</pre><button class='copy' onclick="copyText('sig_z')">Copy signature</button>
+    </section>
+    
+
+    <section>
+      <h2>Verification</h2>
+      <p><strong>Valid:</strong> No</p><pre>[5886, 17650, 16443, 29191]</pre>
+    </section>
+    
+
+    <section>
+      <h2>Notes</h2>
+      
+    <p>This is a tiny pedagogical example showing the flow of a lattice-style
+    signature scheme. It is intentionally insecure and uses tiny parameters.
+    Do not use this for real cryptography.</p>
+    
+    </section>
+    
+</body></html>
